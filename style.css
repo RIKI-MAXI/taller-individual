@@ -1,0 +1,54 @@
+/* RESET */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font-main); background: var(--color-bg); color: var(--color-text); line-height: 1.6; }
+.container { width: 100%; max-width: 1000px; padding: 0 1.5rem; margin: 0 auto; }
+.hidden { display: none !important; }
+
+/* HEADER */
+.header { padding: 1.5rem 0; text-align: center; border-bottom: 1px solid var(--color-border); }
+.logo { color: var(--color-primary); font-size: 1.8rem; }
+
+/* PLANES */
+.plans-section { padding: 3rem 0; }
+.section-title { text-align: center; margin-bottom: 2rem; }
+.plans-grid { display: grid; gap: 1.5rem; grid-template-columns: 1fr; }
+
+.plan-card {
+    background: var(--color-bg-card);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    text-align: center;
+    border: 2px solid transparent;
+    transition: 0.3s;
+}
+.plan-card.active { border-color: var(--color-primary); background: #222; }
+.price { font-size: 1.5rem; font-weight: bold; margin: 1rem 0; }
+
+/* BOTONES */
+.btn { width: 100%; padding: 0.9rem; border-radius: 50px; cursor: pointer; font-weight: bold; border: none; font-size: 1rem; }
+.btn-primary { background: var(--color-primary); color: #000; }
+.btn-primary:hover { background: var(--color-primary-hover); transform: scale(1.02); }
+.btn-outline { background: transparent; border: 2px solid var(--color-text-muted); color: #fff; }
+
+/* FORMULARIO */
+.checkout-section { padding-bottom: 5rem; }
+.card { background: var(--color-bg-card); padding: 2.5rem; border-radius: var(--border-radius); }
+.selected-plan-box { background: var(--color-bg-input); padding: 1rem; border-radius: 8px; margin-bottom: 2rem; text-align: center; border-left: 5px solid var(--color-primary); }
+
+.form-group { margin-bottom: 1.5rem; }
+label { display: block; font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 0.5rem; }
+input { width: 100%; padding: 0.9rem; background: var(--color-bg-input); border: 1px solid var(--color-border); color: #fff; border-radius: 8px; font-size: 1rem; }
+input:focus { outline: none; border-color: var(--color-primary); }
+
+/* ERRORES */
+.error-msg { color: var(--color-error); font-size: 0.75rem; display: none; margin-top: 0.4rem; }
+.form-group.error input { border-color: var(--color-error); }
+.form-group.error .error-msg { display: block; }
+
+.success-screen { text-align: center; padding: 6rem 0; }
+
+/* ESCRITORIO */
+@media (min-width: 768px) {
+    .plans-grid { grid-template-columns: repeat(3, 1fr); }
+    .form-component { max-width: 480px; margin: 0 auto; }
+}

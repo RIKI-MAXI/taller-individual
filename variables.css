@@ -1,0 +1,16 @@
+:root {
+    /* Paleta SoundVibe - Dark Mode */
+    --color-primary: #1db954;       /* Verde vibrante */
+    --color-primary-hover: #1ed760;
+    --color-bg: #121212;            /* Fondo principal */
+    --color-bg-card: #181818;       /* Fondo de tarjetas */
+    --color-bg-input: #282828;      /* Fondo de inputs */
+    --color-text: #ffffff;
+    --color-text-muted: #b3b3b3;
+    --color-error: #ff4d4d;
+    --color-border: #333333;
+
+    /* Configuración Visual */
+    --border-radius: 12px;
+    --font-main: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
